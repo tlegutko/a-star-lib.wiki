@@ -1,1 +1,7 @@
-api
+Api for A* agorithm consists of several simple methods which define the problem to solve. They provide sufficient description of a problem, its heuristic and states space. Method signatures contain sumbol State which aliases a generic type T representing a state in A* algorithm.
+
+* **Start start()** - Returns start state for the algorithm to start with.
+* **boolean isEnd(State)** - Tests if a given state is an ending state for the problem.
+* **List[State] neighbours(State)** - Returns neighbour states reachable from the given state.
+* **double heuristic(State)** - Returns heuristic for given state. Heuristic function must be admissible.
+* **double cost(State, State)** - Returns a cost of traveling between two states. This implementation guarantees to call this function only on two states that are neighbours.
