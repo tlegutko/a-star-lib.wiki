@@ -1,4 +1,4 @@
-Api for A* agorithm consists of several simple methods which define the problem to solve. They provide sufficient description of a problem, its heuristic and states space. Method signatures contain sumbol State which aliases a generic type T representing a state in A* algorithm.
+Api for A* agorithm consists of several simple methods which define the problem to solve. They provide sufficient description of a problem, its heuristic and state-space model. Method signatures contain sumbol State which aliases a generic type T representing a state in A* algorithm.
 
 * **Start start()** - Returns start state for the algorithm to start with.
 * **boolean isEnd(State)** - Tests if a given state is an ending state for the problem.
