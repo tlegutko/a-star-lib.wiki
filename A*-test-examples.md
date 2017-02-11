@@ -1,4 +1,4 @@
-***([Test Repository](https://github.com/tlegutko/a-star-tests))***
+***[Test Repository](https://github.com/tlegutko/a-star-tests)***
 
 Testing environment for this implementation of A* consists of two problems: finding the shortest path on a plane and finding the shortest path for a car to go through labirynth while moving using specific rules (described below).
 
