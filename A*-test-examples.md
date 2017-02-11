@@ -7,3 +7,7 @@ These are simple tests in which a labyrinth is given, and a time step is a move 
 **Cars tests**
 
 These complex tests are used for checking performance of the algorithm. A specification for such tests consists of car(s) starting position(s), target position and 2D labirynth description. A time step (number of which is to be minimized) represents a single move of all cars. A state of a car is represented by its position on the labyrinth as well as by its speed [vx, vy] which can be regarded to represent car inertia. A move of a car is modifying each component of speed vector by +1, 0 or -1 and them moving a car by a number of steps equal by value with its speed vector.
+
+***Parallel heuristic calculation test results***
+
+All tests were performed using two appraches. In one of them heuristic function was calculated sequentially, in the second apprach heuristic function calls were performed in parallel using 8 actors. Result of parallelization were poor. Sequential part of the algorithm occeured to be so big, that using 8 parallel actors resulted in only 10-20% time reduction. During development process all tests were also performed in parallel using Java threads which resulted in time reduction similar to actors approach.
