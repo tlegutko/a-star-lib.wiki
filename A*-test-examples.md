@@ -16,7 +16,7 @@ Cars test, as a complex A* related problems, require a well designed admissible 
 
 **Heuristic calculation for multiple cars examples**
 
-In case of multiple cars examples hauristic value was firstly calculated as a maximum value of a single car heuristic calculation where the single car hauristic calculation was the one described above. Alternative approach was to calculate heuristic function value as a maximum of results of whole A* algorithm evaluation on a single car. This second approach resulted in much slower problem solving. However, counting heuristic function calls showed that calculating A* inside of hauristic function resulted in much less hauristic function calculations.
+In case of multiple cars examples heuristic value was firstly calculated as a maximum value of a single car heuristic calculation where the single car hauristic calculation was the one described above. Alternative approach was to calculate heuristic function value as a maximum of results of whole A* algorithm evaluation on a single car. This second approach resulted in much slower problem solving. However, counting heuristic function calls showed that calculating A* inside of heuristic function resulted in much less heuristic function calculations.
 
 **Parallel heuristic calculation test results**
 
